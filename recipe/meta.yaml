@@ -3,7 +3,7 @@
 
 package:
   name: r-qtlrel
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 15403d0b0850de06888afb39e5487c713ee042c04287b8466452e08f51610094
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
